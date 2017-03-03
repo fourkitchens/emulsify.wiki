@@ -4,5 +4,7 @@
     * [For Designers](https://github.com/fourkitchens/emulsify/wiki/For-Designers)
     * [Gulp Config](https://github.com/fourkitchens/emulsify/wiki/Gulp-Config)
     * [Drupal Components](https://github.com/fourkitchens/emulsify/wiki/Drupal-Components)
+* Exampmles
+    * [When to use include, extends, and embed](https://github.com/fourkitchens/emulsify/wiki/When-to-use-include,-extends,-and-embed)
 * [Acknowledgements](https://github.com/fourkitchens/emulsify/wiki/Acknowledgements)
 * [To-do](https://github.com/fourkitchens/emulsify/wiki/To-dos)
