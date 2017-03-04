@@ -1,8 +1,10 @@
 ## Including Components in Drupal
 
-From your Drupal Twig templates in `templates/` you can use Twig's `{% include %}`, `{% extends %}`, or `{% embed %}` statements to include your Pattern Lab Twig template files. Each of the top level folders has a Twig Namespace like `@organisms` (see emulsify.info.yml for the namespace conventions) and then you append the path down to the file like below.
+From your Drupal Twig templates in `templates/` you can use Twig's `{% include %}`, `{% extends %}`, and `{% embed %}` statements to include your Pattern Lab Twig template files. Each of the top level folders has a Twig Namespace like `@organisms` (see [emulsify.info.yml](https://github.com/fourkitchens/emulsify/blob/master/emulsify.info.yml) for the namespace conventions) and then you append the path down to the file like below.
 
-`{% include "@organisms/path/to/file.twig" %}`
+```twig
+{% include "@organisms/path/to/file.twig" %}
+```
 
 ### Atomic Design Structure
 
@@ -10,9 +12,9 @@ As a Drupal developer, it may be helpful to think of the Atomic Design structure
 
 ### Passing Variables
 
-One of the biggest benefits of this component system is being able to give  concise, logical names to your variables. However, Drupal has it's own variable syntax that you will need to leverage to pass data. Below is an example from the page title template (`templates/page-title.html.twig`) of how to pass that data using Twig's `{% include %}` statement. Notice that the component uses a   `{{ heading_1 }}` variable but the Drupal template uses `{{ title }}`. Simply pass the Drupal variable to the component variable as follows:
+One of the biggest benefits of this component system is being able to give  concise, logical names to your variables. However, Drupal has it's own variable syntax that you will need to leverage to pass data. Below is an example from the page title template (`templates/page-title.html.twig`) of how to pass that data using Twig's `{% include %}` statement. Notice that the component uses a `{{ heading_1 }}` variable but the Drupal template uses `{{ title }}`. Simply pass the Drupal variable to the component variable as follows:
 
-```
+```twig
 {% include "@atoms/02-text/00-headings/heading-1/heading-1.twig"
   with {
     "heading_1": title
@@ -20,14 +22,26 @@ One of the biggest benefits of this component system is being able to give  conc
 %}
 ```
 
-Below is a more complex example:
+Below are more complex examples:
 
-```
+```twig
 {% include "@molecules/info-box/info-box.twig"
   with {
     "infobox_title": content.field_paragraph_info_box_label,
     "infobox_text": content.field_paragraph_info_box_text,
     "infobox_link": content.field_paragraph_info_box_link.0['#url']
+  }
+%}
+```
+or
+```twig
+{% include "@molecules/card/01-card.twig"
+  with {
+    "card_title": label,
+    "card_img_src": file_url(content.field_image['#items'].entity.uri.value),
+    "card_body": body,
+    "card_link_text": content.field_link.0['#title'],
+    "card_link_url": content.field_link.0['#url'],
   }
 %}
 ```
