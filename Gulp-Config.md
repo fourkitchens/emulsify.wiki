@@ -10,7 +10,7 @@ Emulsify keeps Gulp config in a dedicated file and allows you to override those 
 
 ### Available Commands
 
-### SVG icons
+#### SVG icons
 
 We are using a gulp SVG sprite generator, which automatically creates the SVG CSS in `_icon_sprite.scss` including a Sass mixin and class (using that mixin) for each icon. Simply add separate SVG files into `images/icons/src/` and run: 
 
