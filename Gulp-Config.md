@@ -33,3 +33,5 @@ To automatically deploy your Pattern Lab instance to Github Pages for public rev
 `gulp deploy`
 
 This will automatically create your gh-pages branch and send the correct files into that branch. Your Pattern Lab instance will then be available at https://YOUR_GITHUB_ORG.github.io/emulsify/pattern-lab/public/ (check your repo settings for exact base url).
+
+This is what was used to deploy [the Emulsify demo](https://fourkitchens.github.io/emulsify/pattern-lab/public/). 
