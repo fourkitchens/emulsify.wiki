@@ -30,7 +30,7 @@ WebPageTest.org: `gulp wpt`
 
 To automatically deploy your Pattern Lab instance to Github Pages for public review, simply run:
 
-`gulp deploy`
+`gulp ghpages-deploy`
 
 This will automatically create your gh-pages branch and send the correct files into that branch. Your Pattern Lab instance will then be available at https://YOUR_GITHUB_ORG.github.io/emulsify/pattern-lab/public/ (check your repo settings for exact base url).
 
