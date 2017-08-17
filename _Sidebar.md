@@ -1,6 +1,7 @@
 * [Home](https://github.com/fourkitchens/emulsify/wiki)
 * Basics
     * [Orientation](https://github.com/fourkitchens/emulsify/wiki/Orientation)
+    * [Installation](https://github.com/fourkitchens/emulsify/wiki/Installation)
     * [For Designers](https://github.com/fourkitchens/emulsify/wiki/For-Designers)
     * [Gulp Config](https://github.com/fourkitchens/emulsify/wiki/Gulp-Config)
     * [Drupal Components](https://github.com/fourkitchens/emulsify/wiki/Drupal-Components)
