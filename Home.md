@@ -1,1 +1,11 @@
 Welcome to the Emulsify wiki!
+
+Info is broken down by category in the Table of Contents in the sidebar. --->
+
+* If you're brand new to Emulsify and component-based theming, checkout the [Orientation page](https://github.com/fourkitchens/emulsify/wiki/Orientation).
+
+* If you just want to get started, visit the [Installation page](https://github.com/fourkitchens/emulsify/wiki/Installation).
+
+If you have any questions, join the [Drupal Twig Slack](https://drupaltwig-slack.herokuapp.com/) and ask away!
+
+(Hint: Some of us have notifications setup to ping us when anyone types the word "Emulsify" in the Drupal Twig Slack channels)
