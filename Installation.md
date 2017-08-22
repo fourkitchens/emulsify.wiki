@@ -42,6 +42,8 @@ No. Your new custom theme is not a subtheme of Emulsify, and has no references t
 
 You can use Emulsify as your theme!
 
+However, any changes you make to the components will be overwritten when you update Emulsify. So, it's recommended that you run the drush command to create a clone, and make your customizations there.
+
 **I enabled Emulsify but I am getting a `Command emulsify needs the following extension(s) enabled to run: emulsify.` message.**
 
 Try running `drush cc drush`. Even though the theme is enabled, you may still receive this error if drush doesn't recognize the command yet.
