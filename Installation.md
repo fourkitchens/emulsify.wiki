@@ -29,5 +29,19 @@
   3. `cd emulsify`
   4. `npm install` or `yarn install`
   5. Enable Emulsify and its dependencies `drush en emulsify components unified_twig_ext -y`
-  6. Optional (but recommended): Create cloned theme `drush emulsify "Theme Name"` (You may need to run `drush cc drush` to clear the drush cache. Also, you can run `drush help emulsify` for other available options)
+  6. Optional: Create cloned theme `drush emulsify "Theme Name"` (You may need to run `drush cc drush` to clear the drush cache. Also, you can run `drush help emulsify` for other available options)
   7. Enable your new theme in Drupal
+
+### Drupal installation FAQ
+
+**Do I need to run `npm install` or `yarn install` on Emulsify if I use the drush command to create my own custom clone?**
+
+No. Your new custom theme is not a subtheme of Emulsify, and has no references to the original Emulsify contributed theme. You should do all development on the new cloned theme, including running any npm/gulp tasks or doing any local gulp config.
+
+**Do I have to use the drush command or can I just use Emulsify as-is?**
+
+You can use Emulsify as your theme!
+
+**I enabled Emulsify but I am getting a `Command emulsify needs the following extension(s) enabled to run: emulsify.` message.**
+
+Try running `drush cc drush`. Even though the theme is enabled, you may still receive this error if drush doesn't recognize the command yet.
