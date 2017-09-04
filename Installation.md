@@ -6,20 +6,23 @@
   4. Optional: [Yarn](https://github.com/yarnpkg/yarn)
 
 ## Quickstart (Emulsify Standalone)
+Emulsify supports both NPM and YARN.
 
-  1. `composer create-project fourkitchens/emulsify --stability dev --no-interaction emulsify`
-  2. `cd emulsify`
-  3. `npm install` or `yarn install`
+Install with NPM:
+`composer create-project fourkitchens/emulsify --stability dev --no-interaction emulsify && cd emulsify && npm install`
+
+Install with Yarn:
+`composer create-project fourkitchens/emulsify --stability dev --no-interaction emulsify && cd emulsify && yarn install`
 
 ## Drupal-specific installation
 
 ### In a Composer-based Drupal install (recommended)
 
   1. `composer require fourkitchens/emulsify`
-  2. `cd web/themes/contrib/emulsify/`
-  3. `npm install` or `yarn install`
-  4. Enable Emulsify and its dependencies `drush en emulsify components unified_twig_ext -y`
-  5. Optional (but recommended): Create cloned theme `drush emulsify "Theme Name"` (You may need to run `drush cc drush` to clear the drush cache. Also, you can run `drush help emulsify` for other available options)
+  2. Enable Emulsify and its dependencies `drush en emulsify components unified_twig_ext -y`
+  3. **Optional**: Create cloned theme `drush emulsify "THEME NAME"` (You may need to run `drush cc drush` to clear the drush cache. Also, you can run `drush help emulsify` for other available options)
+  4. If you created a cloned theme, `cd web/themes/custom/THEME_NAME/`. If not, `cd web/themes/contrib/emulsify/`
+  5. `npm install` or `yarn install`
   6. Enable your new theme in Drupal
 
 ### In a non-Composer Drupal install (e.g. tarball download from drupal.org)
