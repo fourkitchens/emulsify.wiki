@@ -14,6 +14,12 @@ Install with NPM:
 Install with Yarn:
 `composer create-project fourkitchens/emulsify --stability dev --no-interaction emulsify && cd emulsify && yarn install`
 
+## Committing to Emulsify
+
+1. Clone the repository and cd into the created directory
+2. `composer install`
+3. `yarn (or npm) install`
+
 ## Drupal-specific installation
 
 ### In a Composer-based Drupal install (recommended)
