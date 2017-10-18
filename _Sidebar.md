@@ -7,6 +7,5 @@
     * [Drupal Usage](https://github.com/fourkitchens/emulsify/wiki/Drupal-Usage)
 * Examples
     * [When to use include, extends, and embed](https://github.com/fourkitchens/emulsify/wiki/When-to-use-include,-extends,-and-embed)
-    * [Data attributes](https://github.com/fourkitchens/emulsify/wiki/Adding-Data-Attributes)
 * [Acknowledgements](https://github.com/fourkitchens/emulsify/wiki/Acknowledgements)
 * [To-do](https://github.com/fourkitchens/emulsify/wiki/To-dos)
