@@ -33,7 +33,7 @@ This allows for the following classes:
 
 ### JS
 
-- You can write all component javascript inside your component directory. For the sake of the styleguide, all component javascript is concatenated into a single `dist/scripts-styleguide.js` file.
+- We encourage writing all javascript inside its logical component directory (see [the Accordion component](https://github.com/fourkitchens/emulsify/tree/develop/components/_patterns/02-molecules/accordion-item) for an example). For the sake of the styleguide, all component javascript is concatenated into a single `dist/scripts-styleguide.js` file.
 - Other systems (including Drupal) should handle adding javascript more elegantly (see [JavaScript in Drupal](https://github.com/fourkitchens/emulsify/wiki/Drupal-Usage#javascript-in-drupal) for Drupal instructions).
 
 ### Pattern Lab
