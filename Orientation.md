@@ -33,8 +33,8 @@ This allows for the following classes:
 
 ### JS
 
-- All component javascript is concatenated into `dist/scripts-styleguide.js` for the sake of the styleguide.
-- Other systems (including Drupal) should handle adding javascript more elegantly (see `docs/drupal-components.md` for Drupal instructions). That said, `components/_patterns/00-base/global/global.js` is copied directly into `dist/scripts.js` to be used as a global javascript file (should only be for global javascript).
+- You can write all component javascript inside your component directory. For the sake of the styleguide, all component javascript is concatenated into a single `dist/scripts-styleguide.js` file.
+- Other systems (including Drupal) should handle adding javascript more elegantly (see [JavaScript in Drupal](https://github.com/fourkitchens/emulsify/wiki/Drupal-Usage#javascript-in-drupal) for Drupal instructions).
 
 ### Pattern Lab
 
