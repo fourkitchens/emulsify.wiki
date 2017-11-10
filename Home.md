@@ -6,7 +6,7 @@ Info is broken down by category in the Table of Contents in the sidebar. --->
 
 * If you just want to get started, visit the [Installation page](https://github.com/fourkitchens/emulsify/wiki/Installation).
 
-* We have a [series of videos](https://www.youtube.com/playlist?list=PLO9S6JjNqWsGMQLDfE8Ekt0ryrGa3g4km) for you to learn more.
+* We have a [series of videos](https://www.youtube.com/playlist?list=PLO9S6JjNqWsGMQLDfE8Ekt0ryrGa3g4km) for you to learn more about Emulsify.
 
 If you have any questions, join the [Drupal Twig Slack](https://drupaltwig-slack.herokuapp.com/) and ask away!
 
