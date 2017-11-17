@@ -37,9 +37,10 @@ Install with Yarn:
   2. `composer create-project fourkitchens/emulsify --stability dev --no-interaction emulsify`
   3. `cd emulsify`
   4. `npm install` or `yarn install`
-  5. Enable Emulsify and its dependencies `drush en emulsify components unified_twig_ext -y`
-  6. Optional: Create cloned theme `drush emulsify "Theme Name"` (You may need to run `drush cc drush` to clear the drush cache. Also, you can run `drush help emulsify` for other available options)
-  7. Enable your new theme in Drupal
+  5. Download the [Unified Twig Extensions module from Github](https://github.com/drupal-pattern-lab/unified-twig-extensions) (not available on Drupal.org) to `modules`
+  6. Enable Emulsify and its dependencies `drush en emulsify components unified_twig_ext -y`
+  7. Optional: Create cloned theme `drush emulsify "Theme Name"` (You may need to run `drush cc drush` to clear the drush cache. Also, you can run `drush help emulsify` for other available options)
+  8. Enable your new theme in Drupal
 
 ### Drupal installation FAQ
 
