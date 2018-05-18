@@ -8,7 +8,7 @@
 * Examples
     * [When to use include, extends, and embed](https://github.com/fourkitchens/emulsify/wiki/When-to-use-include,-extends,-and-embed)
 * Environment-specific Instructions
-    * Docksal
+    * [Docksal](https://github.com/fourkitchens/emulsify/wiki/Emulsify-on-the-Docksal-stack)
     * Lando
 * [Acknowledgements](https://github.com/fourkitchens/emulsify/wiki/Acknowledgements)
 * [To-do](https://github.com/fourkitchens/emulsify/wiki/To-dos)
