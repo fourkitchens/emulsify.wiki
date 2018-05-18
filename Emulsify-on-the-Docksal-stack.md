@@ -1,3 +1,5 @@
+**_NOTE: This is community contributed documentation provided by [igorlakic](https://github.com/fourkitchens/emulsify/pull/205)_**
+
 This is a short "How to" for using [Emulsify](https://github.com/fourkitchens/emulsify) Drupal theme with [Docksal](https://github.com/docksal/docksal) development environment.
 
 ## How to:
