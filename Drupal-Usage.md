@@ -52,7 +52,7 @@ Drupal has specific Twig functions, filters, tags, etc. that it uses that Patter
 
 ## JavaScript in Drupal
 
-- Component-specific javascript should be written inside each component alongside the HTML/Twig and CSS. From there, add it [as a library](https://www.drupal.org/theme-guide/8/assets) in the theme and use Drupal's `attach_library` function to add the JS inside Drupal's Twig files (e.g., `{{ attach_library('emulsify/LIBRARY_NAME') }}`). That way, that javascript will only be loaded when needed.
+- Component-specific javascript should be written inside each component alongside the HTML/Twig and CSS. From there, add it [as a library](https://www.drupal.org/theme-guide/8/assets) in the theme and use Drupal's `attach_library` function inside your component Twig file (e.g., `{{ attach_library('emulsify/LIBRARY_NAME') }}`). Because we use [a modified version of the attach_library function](https://github.com/drupal-pattern-lab/attach-library-twig-extension) in Emulsify, this will ensure your library is added in both Pattern Lab and Drupal.
 - You can use [Drupal.behaviors](https://www.drupal.org/node/2269515) inside pattern lab, but you will need to follow the instructions for symlinking the correct files and uncommenting some lines in `components/_meta/_01-foot.twig`. See `components/_patterns/02-molecules/accordion-item/accordion-item.js` for an example usage.
 
 ### Resources
