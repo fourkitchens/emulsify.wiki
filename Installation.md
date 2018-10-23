@@ -26,7 +26,7 @@ Install with Yarn:
 
 1. Require emulsify in your project `composer require fourkitchens/emulsify`
 2. Create your new theme by cloning emulsify `php emulsify.php "THEME NAME"` (Run `php emulsify.php -h` for other available options)
-3. Move into your theme directory `cd web/themes/custom/THEME_NAME/`
+3. Move into your theme directory `cd $ROOT/themes/custom/THEME_NAME/`
 4. Install the theme dependencies `npm install` or `yarn install`
 5. Enable your theme and its dependencies `drush then THEME_NAME -y && drush en components unified_twig_ext -y`
 6. Proceed to [the "Starting Pattern Lab"](https://github.com/fourkitchens/emulsify#starting-pattern-lab-and-watch-task) section
