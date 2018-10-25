@@ -2,12 +2,13 @@
 * Basics
     * [Orientation](https://github.com/fourkitchens/emulsify/wiki/Orientation)
     * [Installation](https://github.com/fourkitchens/emulsify/wiki/Installation)
+    * [Install without Composer](https://github.com/fourkitchens/emulsify/wiki/Install-without-Composer)
     * [For Designers](https://github.com/fourkitchens/emulsify/wiki/For-Designers)
     * [Gulp Config](https://github.com/fourkitchens/emulsify/wiki/Gulp-Config)
     * [Drupal Usage](https://github.com/fourkitchens/emulsify/wiki/Drupal-Usage)
 * Examples
     * [When to use include, extends, and embed](https://github.com/fourkitchens/emulsify/wiki/When-to-use-include,-extends,-and-embed)
-* Environment-specific Instructions
+* Environment-specific or Special Instructions
     * [Docksal](https://github.com/fourkitchens/emulsify/wiki/Emulsify-on-the-Docksal-stack)
 * [Acknowledgements](https://github.com/fourkitchens/emulsify/wiki/Acknowledgements)
 * [To-do](https://github.com/fourkitchens/emulsify/wiki/To-dos)
