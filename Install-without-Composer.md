@@ -20,4 +20,4 @@ _It isn't recommended to install Emulsify without composer. Instructions provide
 10. In `$ROOT/themes/custom/$THEME_NAME/package.json` remove `"postinstall": "./scripts/pattern_lab.sh && ./scripts/twig_functions.sh"`.
 11. `cd $ROOT/themes/custom/$THEME_NAME`
 12. Run `yarn` or `npm install`
-13. Run `yarn start` or `npm start` (edited)
+13. Run `yarn start` or `npm start`
