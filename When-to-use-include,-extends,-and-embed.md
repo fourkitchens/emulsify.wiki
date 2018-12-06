@@ -1,6 +1,6 @@
 ## Using Components in Templates
 
-Because Drupal 8 leverages Twig, we have multiple ways of passing components into templates, namely [`include`](https://twig.symfony.com/doc/2.x/tags/include.html), [`extends`](https://twig.symfony.com/doc/2.x/tags/extends.html) and [`embed`](https://twig.symfony.com/doc/2.x/tags/embed.html). Below we'll walk through usage of each. First we'll walk through include and embed using Emulsify's link component as an example.
+Because Drupal 8 leverages Twig, we have multiple ways of passing components into templates, namely [`include`](https://twig.symfony.com/doc/2.x/tags/include.html), [`extends`](https://twig.symfony.com/doc/2.x/tags/extends.html) and [`embed`](https://twig.symfony.com/doc/2.x/tags/embed.html). Below we'll walk through usage of each. First we'll walk through `include` and `embed` using Emulsify's link component as an example.
 
 ```
 {% set link_base_class = link_base_class|default('link') %}
@@ -20,7 +20,7 @@ Because Drupal 8 leverages Twig, we have multiple ways of passing components int
 
 ### Twig Include `{% include "@atoms/path/to/file.twig" %}`
 
-[`Include`](https://twig.symfony.com/doc/2.x/tags/include.html) is the simplest form of requiring one template in another. It allows you to pass the content of one template into another, replacing variables. See below for an example of including a link within a template.
+[`Include`](https://twig.symfony.com/doc/2.x/tags/include.html) is the simplest form of requiring a component in a template. It allows you to pass the content of a component into a template, replacing variables. See below for an example:
 
 ```
 {% include "@atoms/01-links/link/link.twig" with {
@@ -35,7 +35,7 @@ See `templates/content/page-title.html.twig` for an example of `include` in Emul
 
 ### Twig Embed `{% embed "@atoms/path/to/file.twig" %}{% endembed %}`
 
-[`Embed`](https://twig.symfony.com/doc/2.x/tags/embed.html) is the most robust Twig statement for including content from another template. It allows you to include the content from another template, pass variables to that template, and replace Twig Blocks inside the embed statement. See below for an example using our link component:
+[`Embed`](https://twig.symfony.com/doc/2.x/tags/embed.html) is the most robust Twig statement for including a component inside a template. It allows you to include the component's contents, pass variables to that component, and replace the contents of Twig blocks. See below for an example using the same link component:
 
 ```
 {% embed "@atoms/01-links/link/link.twig" with {
@@ -58,12 +58,12 @@ This will output:
 </a>
 ```
 
-As you can see `embed` gives us a lot of possibilities. We can include the link component, change variables within it and also replace Twig blocks within that. 
+As you can see `embed` gives us a lot of possibilities. We can include the contents of the link component, change variables within it and also replace Twig blocks within that. 
 
 See `templates/content/node--article--teaser.html.twig` for an example of `embed` in Emulsify.
 
 ### Twig Extends `{% extends "@atoms/path/to/file.twig" %}`
 
-Like `embed`, [`Extends`](https://twig.symfony.com/doc/2.x/tags/extends.html) allows you to include the contents of another template and replace Twig blocks. However, you cannot replace variables within the template you're including using `extends`. You also cannot have markup outside of your Twig blocks in a template that extends another whereas with `embed` you can have both.
+Like `embed`, [`extends`](https://twig.symfony.com/doc/2.x/tags/extends.html) allows you to include the contents of another template and replace Twig blocks. However, you cannot replace variables in the component you're including using `extends`. You also cannot have markup outside of your Twig blocks in a template that extends another whereas with `embed` you can do both of those things.
 
 See `components/_patterns/05-pages/_page.twig` for an example of `extends` in Emulsify.
