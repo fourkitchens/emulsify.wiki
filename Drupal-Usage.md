@@ -15,11 +15,10 @@ As a Drupal developer, it may be helpful to think of the Atomic Design structure
 One of the biggest benefits of this component system is being able to give  concise, logical names to your variables. However, Drupal has it's own variable syntax that you will need to leverage to pass data. Below is an example from the page title template (`templates/page-title.html.twig`) of how to pass that data using Twig's `{% include %}` statement. Notice that the component uses a `{{ heading_1 }}` variable but the Drupal template uses `{{ title }}`. Simply pass the Drupal variable to the component variable as follows:
 
 ```twig
-{% include "@atoms/02-text/00-headings/heading-1/heading-1.twig"
-  with {
-    "heading_1": title
-  }
-%}
+{% include "@atoms/02-text/00-headings/_heading.twig" with {
+    "heading_level": 1,
+    "heading": title,
+  } %}
 ```
 
 Below are more complex examples:
@@ -35,25 +34,28 @@ Below are more complex examples:
 ```
 or
 ```twig
-{% include "@molecules/card/01-card.twig"
+{% embed "@molecules/card/01-card.twig"
   with {
     "card_title": label,
-    "card_img_src": file_url(content.field_image['#items'].entity.uri.value),
     "card_body": body,
     "card_link_text": content.field_link.0['#title'],
     "card_link_url": content.field_link.0['#url'],
   }
 %}
+  {% block card_img %}
+    {{ content.field_image }}
+  {% endblock %}
+{% endembed %}
 ```
 
 ### Drupal-specific functions, filters and tags
 
-Drupal has specific Twig functions, filters, tags, etc. that it uses that Pattern Lab is not aware of. Pattern Lab has an easy way to add those though, which is in components/\_twig-components/. There are examples of filters and functions already in there (currently you can use the `t()` and `without()` filters and the `kint()` function). Documentation on how to add these can be found [here](https://github.com/pattern-lab/patternengine-php-twig#extending-twig-further).
+Drupal has specific Twig functions, filters, tags, etc. that it uses that Pattern Lab is not aware of. Pattern Lab has an easy way to add those though, which is in components/\_twig-components/. There are examples of filters and functions already in there (e.g., `t()`, `without()`, `kint()` functions). Documentation on how to add these can be found [here](https://github.com/pattern-lab/patternengine-php-twig#extending-twig-further).
 
 ## JavaScript in Drupal
 
-- Component-specific javascript should be written inside each component alongside the HTML/Twig and CSS. From there, add it [as a library](https://www.drupal.org/theme-guide/8/assets) in the theme and use Drupal's `attach_library` function inside your component Twig file (e.g., `{{ attach_library('emulsify/LIBRARY_NAME') }}`). Because we use [a modified version of the attach_library function](https://github.com/drupal-pattern-lab/attach-library-twig-extension) in Emulsify, this will ensure your library is added in both Pattern Lab and Drupal.
-- You can use [Drupal.behaviors](https://www.drupal.org/node/2269515) inside pattern lab, but you will need to follow the instructions for symlinking the correct files and uncommenting some lines in `components/_meta/_01-foot.twig`. See `components/_patterns/02-molecules/accordion-item/accordion-item.js` for an example usage.
+- Component-specific javascript should be written inside each component alongside the HTML/Twig and CSS. From there, add it [as a library](https://www.drupal.org/theme-guide/8/assets) in the theme and use Drupal's `attach_library` function inside your component Twig file (e.g., `{{ attach_library('YOUR_THEME/LIBRARY_NAME') }}`). We use [a modified version of the attach_library function](https://github.com/drupal-pattern-lab/attach-library-twig-extension) in Emulsify, and using this will ensure your library is added in both Pattern Lab and Drupal.
+- You can use [Drupal.behaviors](https://www.drupal.org/node/2269515) inside pattern lab, but you will need to follow the instructions for symlinking the correct files and uncommenting some lines in `components/_meta/_01-head.twig`. See `components/_patterns/02-molecules/accordion-item/accordion-item.js` for an example usage.
 
 ### Resources
 [Component-Driven Development in Drupal](https://www.fourkitchens.com/blog/article/component-based-theming-drupal-8-video-series)
