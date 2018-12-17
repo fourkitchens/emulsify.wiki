@@ -2,7 +2,7 @@
 * Basics
     * [Orientation](https://github.com/fourkitchens/emulsify/wiki/Orientation)
     * [Install (Composer)](https://github.com/fourkitchens/emulsify/wiki/Install-(Composer))
-    * [Install (without Composer)](https://github.com/fourkitchens/emulsify/wiki/Install-without-Composer)
+    * [Install (without Composer)](https://github.com/fourkitchens/emulsify/wiki/Install-(without-Composer))
     * [For Designers](https://github.com/fourkitchens/emulsify/wiki/For-Designers)
     * [Gulp Config](https://github.com/fourkitchens/emulsify/wiki/Gulp-Config)
     * [Drupal Usage](https://github.com/fourkitchens/emulsify/wiki/Drupal-Usage)
