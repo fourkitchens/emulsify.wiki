@@ -6,6 +6,7 @@
     * [For Designers](https://github.com/fourkitchens/emulsify/wiki/For-Designers)
     * [Gulp Config](https://github.com/fourkitchens/emulsify/wiki/Gulp-Config)
     * [Drupal Usage](https://github.com/fourkitchens/emulsify/wiki/Drupal-Usage)
+    * [Custom Twig extensions](https://github.com/fourkitchens/emulsify/wiki/Custom-Twig-extensions-(filters,-functions,-tags,-etc.))
 * Examples
     * [When to use include, extends, and embed](https://github.com/fourkitchens/emulsify/wiki/When-to-use-include,-extends,-and-embed)
 * Environment-specific or Special Instructions
