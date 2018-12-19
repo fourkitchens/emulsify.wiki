@@ -4,7 +4,7 @@ Ever seen this?
 
 Sometimes you need to add a custom Twig extension to Pattern Lab - particularly when using Drupal, which [ships with its own](https://www.drupal.org/docs/8/theming/twig/functions-in-twig-templates). Oftentimes you don't even need Pattern Lab to do anything with it, you just need it to ignore the function or just pass a string. The good news is we have already done this by default for [many of them](https://github.com/fourkitchens/emulsify/tree/develop/components/_twig-components), so you can often just copy and paste from that directory. Let's show an example:
 
-If you need a custom `url` function, go to the [functions directory](https://github.com/fourkitchens/emulsify/tree/develop/components/_twig-components/functions) and copy/paste one of those files (e.g., `pl_kint.function.php`) into a new file named `pl_url.function.php` in the same directory (the `pl_` namespace is important - this tells Drupal to ignore this file). In the code, replace any relevant pieces with your own code like so:
+If you need a custom `url` function, go to the [functions directory](https://github.com/fourkitchens/emulsify/tree/develop/components/_twig-components/functions) and copy/paste one of those files (e.g., `pl_kint.function.php`) into a new file named `pl_url.function.php` in the same directory (the `pl_` namespace is important - this tells Drupal to ignore this file). In the code, replace any relevant pieces with your own like so:
 
 ```
 <?php
